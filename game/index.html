@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light of Marrow Bay — a point and click mystery</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0d0a08; height: 100%; overflow: hidden; }
+  #wrap { position: relative; width: 100vw; height: 100vh; display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; background: #17100b; cursor: default; box-shadow: 0 0 60px rgba(0,0,0,.8); }
+  #hint {
+    position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%);
+    color: #8a7a63; font: 12px/1.4 Georgia, serif; letter-spacing: .04em;
+    opacity: .8; pointer-events: none; text-align: center;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Click to walk &amp; examine &middot; click an inventory item, then a hotspot, to use it &middot; M mutes sound</div>
+</div>
+<div id="selftest" style="display:none"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
